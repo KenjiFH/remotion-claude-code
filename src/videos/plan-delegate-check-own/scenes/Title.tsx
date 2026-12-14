@@ -1,6 +1,6 @@
-import { Body, Numbered } from "../components/Body";
-import { Line } from "../components/Line";
-import { TYPE, color } from "../theme";
+import { Body, Numbered } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { TYPE, color } from "../../../theme";
 
 export const Title = () => (
   <Body>

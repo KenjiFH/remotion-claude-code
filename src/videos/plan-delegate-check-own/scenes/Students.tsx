@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { PRComment } from "../components/PRComment";
-import { TYPE, color, space } from "../theme";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { PRComment } from "../../../components/PRComment";
+import { TYPE, color, space } from "../../../theme";
 
 const Sign = ({ kind, children }: { kind: "+" | "-"; children: ReactNode }) => (
   <>

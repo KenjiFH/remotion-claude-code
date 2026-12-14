@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 import { useCurrentFrame } from "remotion";
-import { COMMANDS } from "../commands";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { PromptPrefix, Typed, promptStyle } from "../components/Prompt";
-import { DUR, progress } from "../motion";
-import { LAYOUT, TYPE, color, space } from "../theme";
+import { COMMANDS } from "../config";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { PromptPrefix, Typed, promptStyle } from "../../../components/Prompt";
+import { DUR, progress } from "../../../motion";
+import { LAYOUT, TYPE, color, space } from "../../../theme";
 
 const COMMIT = COMMANDS.practiceLoop.start;
 

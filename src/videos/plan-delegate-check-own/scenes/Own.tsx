@@ -1,12 +1,12 @@
 import { interpolate, useCurrentFrame } from "remotion";
-import { COMMANDS } from "../commands";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { CheckMark } from "../components/Marks";
-import { PRComment } from "../components/PRComment";
-import { Typed } from "../components/Prompt";
-import { DUR, EASE, progress } from "../motion";
-import { TYPE, border, color, radius, space } from "../theme";
+import { COMMANDS } from "../config";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { CheckMark } from "../../../components/Marks";
+import { PRComment } from "../../../components/PRComment";
+import { Typed } from "../../../components/Prompt";
+import { DUR, EASE, progress } from "../../../motion";
+import { TYPE, border, color, radius, space } from "../../../theme";
 
 const PRESS = 110;
 const QUESTION = COMMANDS.own.start;

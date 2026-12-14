@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { useCurrentFrame } from "remotion";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { progress } from "../motion";
-import { TYPE, color, space } from "../theme";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { progress } from "../../../motion";
+import { TYPE, color, space } from "../../../theme";
 
 const Marker = ({ sign, who }: { sign: string; who?: string }) => (
   <span style={{ color: color.inkMuted }}>

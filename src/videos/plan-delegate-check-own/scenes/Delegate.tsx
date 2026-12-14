@@ -1,10 +1,17 @@
 import { useCurrentFrame } from "remotion";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { CheckMark } from "../components/Marks";
-import { PRComment } from "../components/PRComment";
-import { DUR, EASE, STAGGER, enter, progress, staggerStart } from "../motion";
-import { TYPE, border, color, radius, space } from "../theme";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { CheckMark } from "../../../components/Marks";
+import { PRComment } from "../../../components/PRComment";
+import {
+  DUR,
+  EASE,
+  STAGGER,
+  enter,
+  progress,
+  staggerStart,
+} from "../../../motion";
+import { TYPE, border, color, radius, space } from "../../../theme";
 
 const AGENTS = [
   { name: "agent-1", task: "add filter" },

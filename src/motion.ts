@@ -5,21 +5,6 @@ import { easing } from "./theme";
 export const FPS = 30;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
-export const TOTAL_FRAMES = 2700; // 1:30
-
-// ---- Scene timing (from the video script table) ----
-const s = (sec: number) => Math.round(sec * FPS);
-export const SCENES = {
-  title: { from: s(0), duration: s(8) },
-  practice: { from: s(8), duration: s(10) },
-  plan: { from: s(18), duration: s(8) },
-  delegate: { from: s(26), duration: s(10) },
-  check: { from: s(36), duration: s(14) },
-  own: { from: s(50), duration: s(10) },
-  students: { from: s(60), duration: s(8) },
-  disagree: { from: s(68), duration: s(10) },
-  practiceLoop: { from: s(78), duration: s(12) },
-} as const;
 
 // ---- Durations in frames at 30fps ----
 export const DUR = {

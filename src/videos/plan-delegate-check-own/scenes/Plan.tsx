@@ -1,7 +1,7 @@
-import { Body, Numbered } from "../components/Body";
-import { Line } from "../components/Line";
-import { PRComment } from "../components/PRComment";
-import { TYPE, color } from "../theme";
+import { Body, Numbered } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { PRComment } from "../../../components/PRComment";
+import { TYPE, color } from "../../../theme";
 
 const heading = { color: color.humanStrong, fontWeight: 700 } as const;
 

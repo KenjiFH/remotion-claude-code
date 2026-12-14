@@ -1,9 +1,9 @@
 import { useCurrentFrame } from "remotion";
-import { Body, Numbered } from "../components/Body";
-import { Line } from "../components/Line";
-import { PRComment } from "../components/PRComment";
-import { progress } from "../motion";
-import { TYPE, border, color } from "../theme";
+import { Body, Numbered } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { PRComment } from "../../../components/PRComment";
+import { progress } from "../../../motion";
+import { TYPE, border, color } from "../../../theme";
 
 const Comment = ({ children }: { children: string }) => (
   <span style={{ color: color.inkMuted }}>{children}</span>

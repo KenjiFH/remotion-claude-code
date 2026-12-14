@@ -1,11 +1,18 @@
 import type { ReactNode } from "react";
 import { useCurrentFrame } from "remotion";
-import { Body } from "../components/Body";
-import { Line } from "../components/Line";
-import { CheckMark, CrossMark, OpenMark } from "../components/Marks";
-import { PRComment } from "../components/PRComment";
-import { DUR, EASE, STAGGER, exit, progress, staggerStart } from "../motion";
-import { TYPE, border, color, space } from "../theme";
+import { Body } from "../../../components/Body";
+import { Line } from "../../../components/Line";
+import { CheckMark, CrossMark, OpenMark } from "../../../components/Marks";
+import { PRComment } from "../../../components/PRComment";
+import {
+  DUR,
+  EASE,
+  STAGGER,
+  exit,
+  progress,
+  staggerStart,
+} from "../../../motion";
+import { TYPE, border, color, space } from "../../../theme";
 
 const CODE = [
   "export function buildCache(keys) {",
