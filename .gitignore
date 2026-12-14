@@ -5,3 +5,6 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Apple library music: fine inside the video, not to be shared as a file on its own.
+public/music

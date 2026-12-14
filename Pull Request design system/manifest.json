@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 3,
+  "name": "Pull Request design system",
+  "namespace": "PullRequest",
+  "files": [
+    "components/Annotation/README.md",
+    "components/ChapterTitle/README.md",
+    "components/ChartBar/README.md",
+    "components/ChartLine/README.md",
+    "components/ChatBubble/README.md",
+    "components/CodeBlock/README.md",
+    "components/DoDont/README.md",
+    "components/FlowNode/README.md",
+    "components/LowerThird/README.md",
+    "components/ProgressTracker/README.md",
+    "components/StatCard/README.md",
+    "components/Terminal/README.md",
+    "tokens.css",
+    "tokens.ts"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Annotation",
+      "group": "Code",
+      "summary": "A drawn mark (underline, circle, arrow or bracket) that points at part of the code."
+    },
+    {
+      "name": "ChapterTitle",
+      "group": "Scene chrome",
+      "summary": "A full husky-purple card that opens each chapter with a commit-style title."
+    },
+    {
+      "name": "ChartBar",
+      "group": "Data",
+      "summary": "A horizontal bar chart with direct labels and only a baseline."
+    },
+    {
+      "name": "ChartLine",
+      "summary": "A line chart where the light-purple series is used only for AI output."
+    },
+    {
+      "name": "ChatBubble",
+      "group": "Code",
+      "summary": "A square, left-aligned message block for a prompt (human) or a reply (model)."
+    },
+    {
+      "name": "CodeBlock",
+      "group": "Code",
+      "summary": "A code panel that shows who wrote each line: human code in the white ramp, AI code in light purple."
+    },
+    {
+      "name": "ContrastPairs",
+      "group": "Colors",
+      "page": true
+    },
+    {
+      "name": "DoDont",
+      "group": "Data",
+      "summary": "A paired do / don't card on the same surface, told apart by glyph and color."
+    },
+    {
+      "name": "Durations",
+      "group": "Motion",
+      "page": true
+    },
+    {
+      "name": "Easings",
+      "group": "Motion",
+      "page": true
+    },
+    {
+      "name": "EventStates",
+      "group": "Motion",
+      "page": true
+    },
+    {
+      "name": "FlowNode",
+      "group": "Data",
+      "summary": "Square pipeline nodes joined by connectors, each tagged with an author and a state."
+    },
+    {
+      "name": "GridAnchors",
+      "group": "Layout",
+      "page": true
+    },
+    {
+      "name": "LowerThird",
+      "group": "Scene chrome",
+      "summary": "A name-and-role block that sits at the fixed lower-third anchor (112, 760)."
+    },
+    {
+      "name": "Motifs",
+      "group": "Brand",
+      "page": true
+    },
+    {
+      "name": "ProgressTracker",
+      "group": "Scene chrome",
+      "summary": "A commit graph of square nodes showing which chapter the viewer is in."
+    },
+    {
+      "name": "StatCard",
+      "group": "Data",
+      "summary": "One big number with a short label and a required source line."
+    },
+    {
+      "name": "SyntaxTheme",
+      "group": "Type",
+      "page": true
+    },
+    {
+      "name": "Terminal",
+      "group": "Code",
+      "summary": "A terminal pane where human commands type in and agent lines stream silently in light purple."
+    }
+  ],
+  "assetGroups": []
+}

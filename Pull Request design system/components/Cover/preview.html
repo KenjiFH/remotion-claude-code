@@ -1,0 +1,65 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pull Request</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400&amp;family=Bricolage+Grotesque:opsz,wght@12..96,700&amp;display=block">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--bg); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:320px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:320px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:320px; }
+  .brand { fill:var(--surface-brand); }
+  .deep { fill:var(--surface-raised); }
+  .ai { fill:var(--ai); }
+  .cursor { fill:var(--ai-cursor); }
+  .human { fill:var(--human); }
+  .gut { fill:var(--ink-muted); }
+  rect { rx:var(--radius-none); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:104px; line-height:.95; font-weight:700; letter-spacing:-0.035em; color:var(--ink); }
+  .tag { margin:var(--space-1) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 320" width="480" height="320">
+<!--
+  blocks      surface-brand 208×272 bled off the top (the chapter card, largest) · surface-raised 208×192 bleeding off the right edge (the highlighted row) · bottoms on one line at y=256 — ≈31% of 960×320; square corners (radius-none)
+  arrangement one tall husky slab beside a lower deep slab, space-2 apart, with the ink-muted line-number gutter running down the left like every scene
+  pattern     code lines, from the signature move "light purple streams → purple fill → white": ai bars streaming on surface-raised ending in the ai-cursor block, human bars on surface-brand (accepted lines turn white); space-2 tall at a space-3 pitch
+  scales      bar height space-2, pitch space-3, gutter marks space-2 × space-1, insets space-3; corners radius-none
+-->
+<rect class="gut" x="16" y="40" width="16" height="8"/>
+<rect class="gut" x="16" y="64" width="16" height="8"/>
+<rect class="gut" x="16" y="88" width="16" height="8"/>
+<rect class="gut" x="16" y="112" width="16" height="8"/>
+<rect class="gut" x="16" y="136" width="16" height="8"/>
+<rect class="gut" x="16" y="160" width="16" height="8"/>
+<rect class="gut" x="16" y="184" width="16" height="8"/>
+<rect class="gut" x="16" y="208" width="16" height="8"/>
+<rect class="gut" x="16" y="232" width="16" height="8"/>
+<rect class="brand" x="48" y="-16" width="208" height="272"/>
+<rect class="deep" x="272" y="64" width="208" height="192"/>
+<rect class="human" x="72" y="156" width="128" height="16"/>
+<rect class="human" x="72" y="180" width="96" height="16"/>
+<rect class="human" x="72" y="204" width="160" height="16"/>
+<rect class="human" x="72" y="228" width="64" height="16"/>
+<rect class="ai" x="296" y="84" width="144" height="16"/>
+<rect class="ai" x="296" y="108" width="96" height="16"/>
+<rect class="ai" x="296" y="132" width="160" height="16"/>
+<rect class="ai" x="296" y="156" width="112" height="16"/>
+<rect class="ai" x="296" y="180" width="64" height="16"/>
+<rect class="cursor" x="368" y="180" width="10" height="16"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Pull<br>Request</h1>
+<p class="tag">AI drafts, a person reviews, the person owns the result.</p>
+</div>
+</div>
+</body>
+</html>
