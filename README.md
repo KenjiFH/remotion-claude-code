@@ -9,7 +9,7 @@
   </a>
 </p>
 
-Welcome to your Remotion project!
+A remotion project using claude code to create a repeatable video-gen workflow using your org's or your personal design system with motion instructions from a script.md file
 
 ## Commands
 
